@@ -1,0 +1,16 @@
+HASIL ANALISIS PAIRED T-TEST
+============================
+
+Jumlah Peserta : 20 orang
+
+HIPOTESIS PENELITIAN
+--------------------
+
+H0 : Tidak terdapat perbedaan signifikan antara nilai Pre-Test dan Post-Test.
+H1 : Terdapat perbedaan signifikan antara nilai Pre-Test dan Post-Test.
+
+1. HASIL UJI PAIRED T-TEST
+--------------------------
+T-Statistic : 74.4807
+P-Value     : 0.000000
+
